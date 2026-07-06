@@ -1,4 +1,4 @@
-# 
+# Exclusivo Smallpdf Desktop scripts para Mac OS | Leve Smallpdf Desktop scripts para PC Windows. Com suporte multi-moeda e conciliação bancária — otimizado para máximo desempenho em cada plataforma.
 
 
 
